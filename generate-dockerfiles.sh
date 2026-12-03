@@ -5,7 +5,7 @@ set -euo pipefail
 docker pull quay.io/bfren/alpine
 
 BASE_VERSION="6.0.5"
-ALPINE_BRANCH="v7.0.5"
+ALPINE_BRANCH="v7.0.4"
 S6_VERSION="3.2.3.2"
 
 DEBIAN_VERSIONS="12 13"

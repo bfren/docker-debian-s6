@@ -30,7 +30,7 @@ RUN \
 FROM scratch AS alpine
 
 # ADD checks the branch's latest commit on every build, so a cached copy of an older commit is never used
-ADD https://github.com/bfren/docker-alpine-s6.git#v7.0.5 /
+ADD https://github.com/bfren/docker-alpine-s6.git#v7.0.4 /
 
 
 #======================================================================================================================
