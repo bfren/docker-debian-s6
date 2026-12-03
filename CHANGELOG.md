@@ -9,9 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Base image updated to `bfren/debian` [6.0.4](https://github.com/bfren/docker-debian/blob/v6.0.4/CHANGELOG.md),
+- Base image updated to `bfren/debian` [6.0.5](https://github.com/bfren/docker-debian/blob/v6.0.5/CHANGELOG.md),
   and the S6 overlay to [alpine-s6 7.0.4](https://github.com/bfren/docker-alpine-s6/blob/v7.0.4/CHANGELOG.md).
-  Neither changes this image - Debian keeps its own `apt`-based `bf pkg`.
+  Neither changes this image - Debian keeps its own `apt`-based `bf pkg`, and was not affected by the BusyBox problem
+  fixed in Alpine 4.0.5.
 
 ## [5.0.4] - 2026-11-25
 
