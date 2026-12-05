@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.0.6] - 2026-12-05
+
+### Changed
+
+- Base image updated to `bfren/debian` [6.1.0](https://github.com/bfren/docker-debian/blob/v6.1.0/CHANGELOG.md),
+  which moves to BusyBox 1.38.0, and the S6 overlay to
+  [alpine-s6 7.1.0](https://github.com/bfren/docker-alpine-s6/blob/v7.1.0/CHANGELOG.md).
+
 ## [5.0.5] - 2026-12-03
 
 ### Changed
@@ -71,6 +79,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Images are built and published by the shared `bfren/docker` build workflow (`build.yml`), replacing the separate
   `dev.yml` and `publish.yml` workflows.
 
+[5.0.6]: https://github.com/bfren/docker-debian-s6/compare/v5.0.5...v5.0.6
 [5.0.5]: https://github.com/bfren/docker-debian-s6/compare/v5.0.4...v5.0.5
 [5.0.4]: https://github.com/bfren/docker-debian-s6/compare/v5.0.3...v5.0.4
 [5.0.3]: https://github.com/bfren/docker-debian-s6/compare/v5.0.2...v5.0.3
