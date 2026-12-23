@@ -130,11 +130,11 @@ Images are published to Docker Hub (`bfren/debian-s6`) and Quay.io (`quay.io/bfr
 | `debianX`                     | `debian13`             | You want the latest image for a Debian version        |
 | `debianX-MAJOR`               | `debian13-5`           | You want updates, but not breaking changes            |
 | `debianX-MINOR`               | `debian13-5.0`         | You want fixes only - **recommended for building on** |
-| `debianX-VERSION`             | `debian13-5.0.8`       | You want to pin this image exactly                    |
+| `debianX-VERSION`             | `debian13-5.0.9`       | You want to pin this image exactly                    |
 | `debianX.Y`                   | `debian13.8`           | You want an exact Debian point release                |
-| `debianX.Y-VERSION`           | `debian13.8-5.0.8`     | You want to pin both                                  |
+| `debianX.Y-VERSION`           | `debian13.8-5.0.9`     | You want to pin both                                  |
 | `NAME`, `NAME-MAJOR` …        | `trixie`, `trixie-5.0` | As above, using the Debian release name               |
-| `latest`, `5`, `5.0`, `5.0.8` |                        | As above, on the newest Debian version                |
+| `latest`, `5`, `5.0`, `5.0.9` |                        | As above, on the newest Debian version                |
 
 A new `MAJOR` version means a breaking change. Before moving to one, read the [changelog](CHANGELOG.md), where each breaking change is marked **Breaking**.
 
@@ -185,7 +185,7 @@ Starting, initialisation scripts, service scripts, permissions, templates, sched
 | Utilities            | Alpine's own Busybox                             | Busybox replaces the Debian equivalents (except `dpkg`, `grep`, `find` and a few others that Debian's packages rely on) |
 | Cron                 | Busybox `crond`                                  | Busybox `crond`                                                                                                         |
 | `bf clean`           | Removes the `apk` cache                          | Removes `/var/lib/apt/lists` and `/usr/share/man`                                                                       |
-| `bf tz`              | Installs `tzdata`, then removes it               | Uses the `tzdata` already in Debian                                                                                     |
+| `bf tz`              | Uses the `tzdata` installed with the image       | Uses the `tzdata` already in Debian                                                                                     |
 
 Everything else - the `bf` and `bf-s6` modules, `bf-install`, `/etc/bf` layout, service scripts, crontab and health check - is the same code, so scripts you write for one image work on the other apart from package names.
 
