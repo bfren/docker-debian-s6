@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.0.9] - 2026-12-23
+
+### Changed
+
+- Base image updated to `bfren/debian` [6.1.3](https://github.com/bfren/docker-debian/blob/v6.1.3/CHANGELOG.md),
+  which keeps the saved environment in `$BF_ETC/env.d`. Nothing changes unless you set `BF_ETC` yourself.
+- The S6 overlay is updated to [alpine-s6 7.1.3](https://github.com/bfren/docker-alpine-s6/blob/v7.1.3/CHANGELOG.md),
+  which makes no changes to how the overlay works.
+
 ## [5.0.8] - 2026-12-21
 
 ### Changed
@@ -100,6 +109,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Images are built and published by the shared `bfren/docker` build workflow (`build.yml`), replacing the separate
   `dev.yml` and `publish.yml` workflows.
 
+[5.0.9]: https://github.com/bfren/docker-debian-s6/compare/v5.0.8...v5.0.9
 [5.0.8]: https://github.com/bfren/docker-debian-s6/compare/v5.0.7...v5.0.8
 [5.0.7]: https://github.com/bfren/docker-debian-s6/compare/v5.0.6...v5.0.7
 [5.0.6]: https://github.com/bfren/docker-debian-s6/compare/v5.0.5...v5.0.6
